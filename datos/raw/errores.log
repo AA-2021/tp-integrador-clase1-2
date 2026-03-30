@@ -1,0 +1,12 @@
+--2026-03-30 16:09:22--  https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.111.133, 185.199.109.133, 185.199.110.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.111.133|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 60302 (59K) [text/plain]
+Saving to: '../datos/raw/titanic.csv'
+
+     0K .......... .......... .......... .......... .......... 84% 2,52M 0s
+    50K ........                                              100% 8,44M=0,02s
+
+2026-03-30 16:09:23 (2,82 MB/s) - '../datos/raw/titanic.csv' saved [60302/60302]
+
